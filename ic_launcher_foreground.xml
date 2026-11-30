@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Frosted glass outer ring -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z"
+        android:fillColor="#26FFFFFF"
+        android:strokeColor="#99E8EDF5"
+        android:strokeWidth="1.8" />
+    <!-- Minimalist downward arrow + media bar -->
+    <path
+        android:pathData="M54,39 L54,60 M45,52 L54,61 L63,52"
+        android:strokeColor="#F4F6FA"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M43,67 L65,67"
+        android:strokeColor="#C8D2E3"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round" />
+</vector>

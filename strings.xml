@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VidSave</string>
+    <string name="app_tagline">Universal Video Downloader</string>
+    <string name="notification_channel_name">Video Downloads</string>
+    <string name="notification_channel_desc">Shows live progress for active VidSave downloads</string>
+</resources>
